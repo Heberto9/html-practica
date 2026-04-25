@@ -11,6 +11,10 @@ nav {
     margin-bottom: 20px;
 }
 
-div {
+.card {
     margin-top: 20px;
+}
+
+.hidden {
+    display: none;
 }

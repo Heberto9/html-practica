@@ -10,39 +10,86 @@
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">Mi Sitio</a>
-            <div>
-                <a class="nav-link text-white d-inline" href="index.html">Inicio</a>
-                <a class="nav-link text-white d-inline" href="tags.html">Tags</a>
-                <a class="nav-link text-white d-inline" href="profile.html">Perfil</a>
-            </div>
-        </div>
-    </nav>
-
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
     <div class="container">
-        <header>
-            <h1>Ejemplos de etiquetas HTML</h1>
-        </header>
-
-        <div class="card p-4">
-            <p>Este es un párrafo.</p>
-            <p><strong>Texto en negritas con strong</strong></p>
-            <p>Ejemplo matemático: x<sup>2</sup> + y<sup>2</sup></p>
-            <p>Ejemplo químico: H<sub>2</sub>O</p>
-
-            <br />
-
-            <p>Imagen de ejemplo:</p>
-            <img src="https://via.placeholder.com/200" alt="Imagen" class="img-fluid">
-
-            <br /><br />
-
-            <a href="https://www.google.com" class="btn btn-outline-primary">Ir a Google</a>
+        <a class="navbar-brand" href="index.html">Mi Sitio</a>
+        <div>
+            <a class="nav-link text-white d-inline" href="index.html">Inicio</a>
+            <a class="nav-link text-white d-inline" href="tags.html">Tags</a>
+            <a class="nav-link text-white d-inline" href="profile.html">Perfil</a>
         </div>
     </div>
+</nav>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<div class="container">
+    <header>
+        <h1>Ejemplos de etiquetas HTML</h1>
+    </header>
+
+    <div class="card p-4">
+        <p>Este es un párrafo.</p>
+        <p><strong>Texto en negritas con strong</strong></p>
+        <p>Ejemplo matemático: x<sup>2</sup> + y<sup>2</sup></p>
+        <p>Ejemplo químico: H<sub>2</sub>O</p>
+
+        <br>
+
+        <p>Imagen de ejemplo:</p>
+        <img src="https://via.placeholder.com/200" alt="Imagen" class="img-fluid">
+
+        <br><br>
+
+        <a href="https://www.google.com" class="btn btn-outline-primary">Ir a Google</a>
+    </div>
+
+    <div class="card p-4 mt-4">
+        <h2>Radio buttons</h2>
+
+        <p>Selecciona una opción:</p>
+
+        <input type="radio" name="option" id="option1" value="HTML">
+        <label for="option1">HTML</label><br>
+
+        <input type="radio" name="option" id="option2" value="CSS">
+        <label for="option2">CSS</label><br>
+
+        <input type="radio" name="option" id="option3" value="JavaScript">
+        <label for="option3">JavaScript</label><br><br>
+
+        <p id="radioText" class="hidden">Seleccionaste una opción.</p>
+        <button id="radioButton" class="btn btn-success" disabled>Continuar</button>
+    </div>
+
+    <div class="card p-4 mt-4">
+        <h2>Países y regiones</h2>
+
+        <label>País:</label>
+        <select id="countrySelect" class="form-control">
+            <option value="">Selecciona un país</option>
+        </select>
+
+        <br>
+
+        <label>Región:</label>
+        <select id="regionSelect" class="form-control">
+            <option value="">Selecciona una región</option>
+        </select>
+    </div>
+
+    <div class="card p-4 mt-4">
+        <h2>Checkbox</h2>
+
+        <input type="checkbox" id="check1">
+        <label for="check1">Acepto términos</label><br>
+
+        <input type="checkbox" id="check2">
+        <label for="check2">Acepto condiciones</label><br><br>
+
+        <button id="checkButton" class="btn btn-primary" disabled>Enviar</button>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
